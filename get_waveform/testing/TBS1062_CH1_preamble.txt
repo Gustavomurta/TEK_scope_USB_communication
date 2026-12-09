@@ -1,0 +1,1 @@
+1;8;BIN;RP;MSB;2500;"Ch1, DC coupling, 2.0E0 V/div, 2.5E-4 s/div, 2500 points, Sample mode";Y;1.0E-6;0;-1.25E-3;"s";8.0E-2;0.0E0;1.28E2;"Volts"

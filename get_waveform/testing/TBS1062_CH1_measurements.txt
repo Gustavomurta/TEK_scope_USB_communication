@@ -1,0 +1,16 @@
+TBS1062 - relatório de aquisição
+Amostras: 2500
+XINCR: 1e-06 s
+XZERO: -0.00125 s
+YMULT: 0.08 V/código
+YZERO: 0 V
+YOFF: 128
+Vmin: -0.080000 V
+Vmax: 5.120000 V
+Vpp: 5.200000 V
+Vmedio: 2.517952 V
+Frequência estimada: 1000.000000 Hz
+Período estimado: 1.000000 ms
+Duty cycle estimado: 50.000 %
+Transições de subida: [253 1253 2253]
+Transições de descida: [753 1753]
