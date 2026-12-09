@@ -1,5 +1,5 @@
 # TEK_scope_USB_communication
-Golang - TEK Scope USB communications
+Golang - TEKTRONIX TBS1062 Scope USB communications
 
 Golang is amazing! 
 
